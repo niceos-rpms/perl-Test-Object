@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-Object-0.08.tar.gz",
+      "gost12": "94c6b6587c2886e828b674f0a7b908e106d0f61ce9f73ac107ff9ec792906663",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-Object-0.08.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-Object-0.08.tar.gz",
+      "sha256": "65278964147837313f4108e55b59676e8a364d6edf01b3dc198aee894ab1d0bb",
+      "size": 25008,
+      "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-Object-0.08.tar.gz",
+      "wanted": "Test-Object-0.08.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-Object",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.08-1",
+    "name": "perl-Test-Object",
+    "release": "1",
+    "version": "0.08"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-Object.spec",
+    "gost12": "596b8179cc3bb5e10180e471541f60675162fae546592b5a73733892679b46f6",
+    "preprocessed_sha256": "57bc1453c0209135756185dfbecffaa39de17905e866530b64d8455e8f508006",
+    "sha256": "2bd491e85434658e7dabc28482a20429a14291d5c7e2e0d27bc4408d39e39e35"
+  }
+}

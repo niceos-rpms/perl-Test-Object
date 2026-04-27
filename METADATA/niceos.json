@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-object:perl-test-object:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Carp)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(File::Spec)",
+      "perl(File::Spec::Functions)",
+      "perl(FindBin)",
+      "perl(Scalar::Util) >= 1.16",
+      "perl(Test::Builder::Tester)",
+      "perl(Test::Harness)",
+      "perl(Test::More)",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-Object@0.08-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "356bc981b88ca0ef70e3249ee3112306db9988514a4c74c5e7d7da6bb4498b2a",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-Object",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-Object.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-Object-0.08.tar.gz",
+        "gost12": "94c6b6587c2886e828b674f0a7b908e106d0f61ce9f73ac107ff9ec792906663",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-Object-0.08.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-Object-0.08.tar.gz",
+        "sha256": "65278964147837313f4108e55b59676e8a364d6edf01b3dc198aee894ab1d0bb",
+        "size": 25008,
+        "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-Object-0.08.tar.gz",
+        "wanted": "Test-Object-0.08.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.08-1",
+    "gost12": "596b8179cc3bb5e10180e471541f60675162fae546592b5a73733892679b46f6",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Test-Object",
+    "preprocessed_sha256": "57bc1453c0209135756185dfbecffaa39de17905e866530b64d8455e8f508006",
+    "release": "1",
+    "sha256": "2bd491e85434658e7dabc28482a20429a14291d5c7e2e0d27bc4408d39e39e35",
+    "summary": "Thorough testing of objects via registered handlers",
+    "url": "https://metacpan.org/release/Test-Object",
+    "version": "0.08"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
